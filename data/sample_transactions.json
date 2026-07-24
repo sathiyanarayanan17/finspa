@@ -1,0 +1,54 @@
+[
+  {
+    "transaction_id": "TXN_20260724_001",
+    "user_id": "USER_00142",
+    "amount": 2500.00,
+    "merchant_category": "grocery",
+    "device_type": "android",
+    "device_fingerprint": "DEV_A1B2C3",
+    "city": "Chennai",
+    "upi_app": "GooglePay",
+    "is_new_device": false,
+    "beneficiary_is_new": false,
+    "is_international": false
+  },
+  {
+    "transaction_id": "TXN_20260724_002",
+    "user_id": "USER_00089",
+    "amount": 75000.00,
+    "merchant_category": "transfer_p2p",
+    "device_type": "android",
+    "device_fingerprint": "DEV_X9Y8Z7",
+    "city": "Mumbai",
+    "upi_app": "PhonePe",
+    "is_new_device": true,
+    "beneficiary_is_new": true,
+    "is_international": false
+  },
+  {
+    "transaction_id": "TXN_20260724_003",
+    "user_id": "USER_03421",
+    "amount": 450.00,
+    "merchant_category": "restaurant",
+    "device_type": "ios",
+    "device_fingerprint": "DEV_IOS_001",
+    "city": "Bangalore",
+    "upi_app": "Paytm",
+    "is_new_device": false,
+    "beneficiary_is_new": false,
+    "is_international": false
+  },
+  {
+    "transaction_id": "TXN_20260724_004",
+    "user_id": "USER_00567",
+    "amount": 120000.00,
+    "merchant_category": "online_shopping",
+    "device_type": "android",
+    "device_fingerprint": "DEV_NEW_999",
+    "city": "Delhi",
+    "upi_app": "BHIM",
+    "is_new_device": true,
+    "beneficiary_is_new": true,
+    "is_international": true
+  }
+]
