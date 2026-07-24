@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.9999,
+  "roc_auc": 1.0,
+  "f1_score": 0.9983361064891847,
+  "total_transactions_tested": 10000,
+  "fraud_detected": 301,
+  "actual_fraud": 300
+}
